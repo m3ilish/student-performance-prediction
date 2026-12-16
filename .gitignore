@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Dataset (download from Kaggle) and generated files
+*.csv
+*.png
+!docs/*.png
